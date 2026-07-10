@@ -1,0 +1,44 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+.lh/
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+health_env/
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# Environment Variables
+# ==========================================
+.env
+.env.*
+
+# ==========================================
+# IDE
+# ==========================================
+.vscode/
+.idea/
+*.code-workspace
+
+# API Keys / Credentials
+# ==========================================
+credentials.json
+service_account.json
+token.json
